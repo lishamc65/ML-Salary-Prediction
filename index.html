@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Machine learning salary prediction project using Python, scikit-learn, Streamlit and SHAP.">
+  <title>Employee Salary Prediction | ML Project</title>
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">₹</span> Salary<span>Sense</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#overview">Overview</a><a href="#workflow">Workflow</a><a href="#results">Results</a><a href="#technology">Technology</a>
+      <a class="nav-cta" href="https://github.com/lishamc65/ML-Salary-Prediction" target="_blank" rel="noopener">View Source ↗</a>
+    </nav>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">MACHINE LEARNING MINI PROJECT</p>
+        <h1>Employee Salary<br><span>Prediction System</span></h1>
+        <p class="lead">An interactive machine learning project that estimates employee salary from selected personal, education and professional attributes.</p>
+        <div class="hero-actions"><a class="button primary" href="https://github.com/lishamc65/ML-Salary-Prediction" target="_blank" rel="noopener">Explore GitHub Repository ↗</a><a class="button secondary" href="#overview">Explore the project</a></div>
+        <div class="hero-tags"><span>Python</span><span>Machine Learning</span><span>Streamlit</span><span>Explainable AI</span></div>
+      </div>
+      <div class="preview-card" aria-label="Illustration of the salary prediction application">
+        <div class="window-bar"><i></i><i></i><i></i><span>Salary Prediction System</span></div>
+        <div class="preview-content">
+          <div class="preview-heading"><span class="briefcase">▣</span><div><b>Employee Salary Prediction</b><small>Machine Learning + Explainable AI</small></div></div>
+          <div class="field-grid"><div class="field"><small>AGE</small><b>28 years</b></div><div class="field"><small>EXPERIENCE</small><b>4 years</b></div><div class="field"><small>EDUCATION</small><b>Bachelor's</b></div><div class="field"><small>JOB TITLE</small><b>Software Engineer</b></div></div>
+          <div class="predict-button">Predict Salary <span>→</span></div>
+          <div class="preview-note">Application interface illustration</div>
+        </div>
+      </div>
+    </section>
+    <section class="stats" aria-label="Project highlights"><div><b>5</b><span>Regression models compared</span></div><div><b>5</b><span>Input attributes</span></div><div><b>1</b><span>Interactive Streamlit app</span></div><div><b>SHAP</b><span>Model explainability</span></div></section>
+    <section class="section" id="overview">
+      <div class="section-heading"><p class="eyebrow">01 / PROJECT OVERVIEW</p><h2>What does this project do?</h2><p>The system uses a trained regression pipeline to estimate salary from employee information. It also includes analysis notebooks and an interactive Streamlit interface.</p></div>
+      <div class="cards three"><article class="info-card"><div class="icon">⌕</div><h3>Explore the data</h3><p>Exploratory data analysis to inspect the salary dataset and understand its attributes.</p></article><article class="info-card"><div class="icon">⚙</div><h3>Prepare and train</h3><p>Data preprocessing and comparison of regression algorithms to select a model.</p></article><article class="info-card"><div class="icon">▤</div><h3>Predict and explain</h3><p>Streamlit interface for salary estimation, with charts and an optional SHAP explanation.</p></article></div>
+    </section>
+    <section class="section tinted" id="workflow">
+      <div class="section-heading"><p class="eyebrow">02 / METHODOLOGY</p><h2>Project workflow</h2><p>From raw data to an interactive prediction interface.</p></div>
+      <div class="workflow"><div><span>01</span><b>Dataset</b><small>Salary_Data.csv</small></div><i>→</i><div><span>02</span><b>EDA</b><small>Explore patterns</small></div><i>→</i><div><span>03</span><b>Preprocessing</b><small>Prepare features</small></div><i>→</i><div><span>04</span><b>Model comparison</b><small>Evaluate regressors</small></div><i>→</i><div><span>05</span><b>Prediction app</b><small>Streamlit + SHAP</small></div></div>
+      <div class="feature-row"><div><h3>Prediction inputs</h3><p>Age · Gender · Education Level · Job Title · Years of Experience</p></div><div><h3>Application outputs</h3><p>Predicted salary · Salary comparison chart · Illustrative career-growth chart · SHAP explanation (when available)</p></div></div>
+    </section>
+    <section class="section" id="results">
+      <div class="section-heading"><p class="eyebrow">03 / MODEL EVALUATION</p><h2>Regression model comparison</h2><p>Recorded evaluation results from the project's model comparison file. Higher R² and lower MAE/RMSE indicate better fit on the evaluated data.</p></div>
+      <div class="table-wrap"><table><thead><tr><th>Model</th><th>R² Score</th><th>MAE</th><th>RMSE</th></tr></thead><tbody>
+        <tr class="best"><td>Random Forest <span class="pill">Highest R²</span></td><td>0.8801</td><td>9,967.76</td><td>17,468.77</td></tr>
+        <tr><td>Gradient Boosting</td><td>0.8772</td><td>9,968.11</td><td>17,682.43</td></tr>
+        <tr><td>Extra Trees</td><td>0.8685</td><td>9,478.00</td><td>18,294.80</td></tr>
+        <tr><td>Linear Regression</td><td>0.8507</td><td>12,273.51</td><td>19,498.68</td></tr>
+        <tr><td>Decision Tree</td><td>0.8280</td><td>11,662.48</td><td>20,926.67</td></tr>
+      </tbody></table></div>
+      <p class="fine-print">Values are reproduced from model_comparison.csv. Salary values are shown in the dataset's original numeric units; the source dataset does not specify a currency. Metrics are project evaluation results, not a guarantee of prediction accuracy on new data.</p>
+    </section>
+    <section class="section tinted" id="technology">
+      <div class="section-heading"><p class="eyebrow">04 / TOOLS & FILES</p><h2>Technology used</h2></div>
+      <div class="tech-list"><span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>Streamlit</span><span>Matplotlib</span><span>SHAP</span><span>Jupyter Notebook</span></div>
+      <div class="repo-panel"><div><p class="eyebrow">SOURCE CODE & DOCUMENTATION</p><h3>Explore the complete project on GitHub</h3><p>Browse the Python application, training script, notebooks, dataset, saved model files and setup instructions.</p></div><a class="button primary" href="https://github.com/lishamc65/ML-Salary-Prediction" target="_blank" rel="noopener">Open GitHub Repository ↗</a></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">₹</span> Salary<span>Sense</span></a><p>Employee Salary Prediction System · Machine Learning Mini Project</p><a href="https://github.com/lishamc65/ML-Salary-Prediction" target="_blank" rel="noopener">GitHub Repository ↗</a></footer>
+</body>
+</html>
